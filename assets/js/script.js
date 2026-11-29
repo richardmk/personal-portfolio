@@ -174,8 +174,8 @@ if (contactForm) {
 
 // ============================================
 // Inicialización desde hash en URL
-// (script.js se carga por loader.js DESPUÉS de inyectar los partials,
-//  por lo que window.load ya pudo haber disparado — ejecutamos directo)
+// (script.js se carga al final del <body>, con las secciones ya en el DOM
+//  — ejecutamos directo)
 // ============================================
 {
     const hash = window.location.hash.substring(1);

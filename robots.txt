@@ -1,0 +1,6 @@
+# Nota: en un sitio de proyecto de GitHub Pages los crawlers solo leen
+# /robots.txt en la raíz del dominio; este archivo aplica si se usa dominio propio.
+User-agent: *
+Allow: /
+
+Sitemap: https://richardmk.github.io/personal-portfolio/sitemap.xml
