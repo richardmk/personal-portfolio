@@ -3064,3 +3064,112 @@ a.contact-method:hover {
     }
 }
 
+
+/* ============================================
+   HABILIDADES — Conocimiento práctico / En formación
+   ============================================ */
+.skills-extra {
+    max-width: 900px;
+    margin: 2.5rem auto 0;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 1.25rem;
+}
+
+.skills-extra-group {
+    background: var(--bg-card);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 1.25rem 1.5rem;
+}
+
+.skills-extra-title {
+    font-family: var(--font-mono);
+    font-size: 0.72rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+    color: var(--primary-light);
+}
+
+.skills-extra .service-tech-tags {
+    margin-top: 0.85rem;
+    padding-top: 0;
+    border-top: none;
+}
+
+/* ============================================
+   EXPERIENCIA — Educación y formación
+   ============================================ */
+.edu-block {
+    max-width: 800px;
+    margin: 3.5rem auto 0;
+}
+
+.edu-title {
+    font-family: var(--font-display);
+    font-size: 1.25rem;
+    color: var(--text-primary);
+    margin-bottom: 1rem;
+}
+
+.edu-list {
+    list-style: none;
+    background: var(--bg-card);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    padding: 0.5rem 1.5rem;
+}
+
+.edu-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 1rem;
+    padding: 0.9rem 0;
+    border-bottom: 1px solid var(--border);
+}
+
+.edu-item:last-child {
+    border-bottom: none;
+}
+
+.edu-name {
+    display: block;
+    color: var(--text-primary);
+    font-weight: 600;
+    font-size: 0.95rem;
+}
+
+.edu-org {
+    display: block;
+    color: var(--text-secondary);
+    font-size: 0.85rem;
+}
+
+.edu-date {
+    flex-shrink: 0;
+    font-family: var(--font-mono);
+    font-size: 0.75rem;
+    color: var(--primary-light);
+    white-space: nowrap;
+}
+
+@media (max-width: 480px) {
+    .edu-item {
+        flex-direction: column;
+        gap: 0.25rem;
+    }
+}
+
+[data-theme="light"] .skills-extra-group,
+[data-theme="light"] .edu-list {
+    box-shadow:
+        0 1px 3px rgba(20, 20, 30, 0.04),
+        0 4px 12px rgba(20, 20, 30, 0.06);
+}
+
+/* El badge va sobre la imagen (fondo oscuro fijo): texto claro en ambos temas */
+.project-badge {
+    color: #f0f0f5;
+}
